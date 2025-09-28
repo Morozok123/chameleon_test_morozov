@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Pages xmlns="http://chameleon.ibs-qa.ru/schema/web-elements">
+    <Page name="Главная страница">
+        <Link name="Регистрация" locator="xpath=//a[@class='list-group-item' and contains(text(), 'Регистрация')]"/>
+    </Page>
+    <Page name="Регистрация пользователя">
+        <TextInput name="Имя" locator="id=input-firstname"/>
+        <TextInput name="Фамилия" locator="id=input-lastname"/>
+        <TextInput name="Email" locator="id=input-email"/>
+        <TextInput locator="id=input-password" name="Пароль"/>
+        <CheckBox name="Подписка на рассылку" locator="xpath=//input[@id='input-newsletter']"/>
+        <CheckBox locator="xpath=//input[@name='agree']" name="Согласие с условиями"/>
+        <Button locator="xpath=//button[text()='Продолжить']" name="Продолжить"/>
+    </Page>
+    <Page name="Успешная регистрация">
+        <StaticText name="Надпись успешной регистрации" locator="xpath=//a[text()='Поздравляем! Ваш Личный Кабинет был успешно создан.']"/>
+        <Link name="Личный Кабинет" locator="xpath=//a[contains(text(), 'Личный Кабинет')]"/>
+        <Link name="Выход" locator="xpath=//a[@class='list-group-item' and contains(text(), 'Выход')]"/>
+    </Page>
+    <Page name="Личный кабинет">
+        <Link name="Выход" locator="xpath=//a[@class='list-group-item' and contains(text(), 'Выход')]"/>
+    </Page>
+</Pages>
